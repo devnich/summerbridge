@@ -1,0 +1,10 @@
+#+STARTUP: fold indent
+
+#+TITLE: Summer Bridge Software Carpentry
+#+AUTHOR: Derek Devnich
+
+Data for Summer Bridge workshop series
+
+* Manifest
+1. Introduction to Unix Shell: shelldata
+2. Introduction to Python: pydata
